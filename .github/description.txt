@@ -1,0 +1,6 @@
+- Know issues on the project
+- List of wanted features
+- Instructions for submitting a pull request
+- Background info(funding, sponsors, company)
+- release notes(versoin info)
+- repository info (includes private info)
